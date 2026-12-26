@@ -13,7 +13,7 @@ jobs:
         profile:
           - "release"
         risczero_version:
-          - "3.0.3"
+          - "3.1.0"
         risczero_groth16_version:
           - "0.1.0"
         feature:
@@ -84,7 +84,7 @@ jobs:
           build-args: |
             FEATURES=${{ matrix.feature }}
             PROFILE=${{ matrix.profile }}
-            CARGO_RISCZERO_VARSION=${{ matrix.risczero_version }}
+            CARGO_RISCZERO_VERSION=${{ matrix.risczero_version }}
             RISCZERO_GROTH16_VERSION=${{ matrix.risczero_groth16_version }}
           tags: |
             ghcr.io/${{ github.repository }}:${{ steps.image_tag.outputs.result }}
